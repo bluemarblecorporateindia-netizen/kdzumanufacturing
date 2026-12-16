@@ -55,7 +55,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a href="#" className="brand">
-          <img src="/KDZU%20Manufacturing%20Logo%20on%20White.png" alt="KDZU Manufacturing Pvt. Ltd." />
+          <img src="logo.png" alt="KDZU Manufacturing Pvt. Ltd." />
         </a>
 
         <nav>
