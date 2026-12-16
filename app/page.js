@@ -47,8 +47,8 @@ const products = [
   }
 ];
 
-const phone = "9575907557";
 const whatsapp = "https://wa.me/919575907557";
+const email = "contact@kdzumanufacturing.online";
 
 export default function Home() {
   return (
@@ -66,8 +66,13 @@ export default function Home() {
           <a href="#contact">Contact</a>
         </nav>
 
-        <a className="header-button" href={`tel:${phone}`}>
-          Call Us
+        <a
+          className="header-button"
+          href={whatsapp}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Contact Us
         </a>
       </header>
 
@@ -175,13 +180,8 @@ export default function Home() {
         <p>Contact KDZU Manufacturing Pvt. Ltd. for product enquiries.</p>
 
         <div className="contact-details">
-          <a href={`tel:${phone}`}>Call: {phone}</a>
-          <a
-            href={whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            WhatsApp: {phone}
+          <a href={`mailto:${email}`}>
+            Email: {email}
           </a>
         </div>
 
@@ -193,7 +193,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Enquire on WhatsApp
+          Contact Us on WhatsApp
         </a>
       </section>
 
