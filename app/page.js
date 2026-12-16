@@ -47,6 +47,7 @@ const products = [
   }
 ];
 
+const phone = "9575907557";
 const whatsapp = "https://wa.me/919575907557";
 const email = "contact@kdzumanufacturing.online";
 
@@ -78,16 +79,30 @@ export default function Home() {
 
       <section className="hero" id="home">
         <div className="hero-content">
+
+          <h2 style={{
+            fontSize: "clamp(30px, 4vw, 48px)",
+            fontWeight: 800,
+            marginBottom: "18px",
+            color: "#ffffff"
+          }}>
+            KDZU MANUFACTURING PVT. LTD.
+          </h2>
+
           <p className="eyebrow">CORRUGATED PACKAGING SOLUTIONS</p>
+
           <h1>Packaging Solutions Built Around Your Business</h1>
+
           <p>
             KDZU Manufacturing Pvt. Ltd. offers corrugated box and packaging
             solutions for businesses across different industries.
           </p>
+
           <div className="hero-actions">
             <a className="button-primary" href="#products">
               Explore Products
             </a>
+
             <a className="button-outline" href="#contact">
               Request an Enquiry
             </a>
@@ -118,9 +133,11 @@ export default function Home() {
           {products.map((product) => (
             <article className="product-card" key={product.name}>
               <img src={product.image} alt={product.name} />
+
               <div className="product-info">
                 <h3>{product.name}</h3>
                 <p>{product.description}</p>
+
                 <a
                   href={`${whatsapp}?text=${encodeURIComponent(
                     "Hello KDZU Manufacturing, I want to enquire about " + product.name
@@ -139,6 +156,7 @@ export default function Home() {
       <section className="industries section">
         <p className="eyebrow">PACKAGING APPLICATIONS</p>
         <h2>Serving Diverse Packaging Requirements</h2>
+
         <div className="industry-list">
           <span>Manufacturing</span>
           <span>Industrial Products</span>
@@ -176,10 +194,18 @@ export default function Home() {
 
       <section className="contact-section section" id="contact">
         <p className="eyebrow">GET IN TOUCH</p>
+
         <h2>Discuss Your Packaging Requirements</h2>
-        <p>Contact KDZU Manufacturing Pvt. Ltd. for product enquiries.</p>
+
+        <p>
+          Contact KDZU Manufacturing Pvt. Ltd. for product enquiries.
+        </p>
 
         <div className="contact-details">
+          <a href={`tel:${phone}`}>
+            Phone: {phone}
+          </a>
+
           <a href={`mailto:${email}`}>
             Email: {email}
           </a>
@@ -201,7 +227,10 @@ export default function Home() {
         <p>
           © {new Date().getFullYear()} KDZU Manufacturing Pvt. Ltd. All rights reserved.
         </p>
-        <p>Corrugated Box Manufacturing & Packaging Solutions</p>
+
+        <p>
+          Corrugated Box Manufacturing & Packaging Solutions
+        </p>
       </footer>
     </main>
   );
