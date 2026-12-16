@@ -1,5 +1,4 @@
 
-
 const products = [
   {
     name: "3 Ply Corrugated Boxes",
@@ -29,7 +28,7 @@ const products = [
   {
     name: "Liquor Bottle Corrugated Boxes",
     description: "Protective corrugated cartons designed for bottle transportation.",
-    image: "https://wbc.co.uk/cdn/shop/files/b6-6-bottle-budget-shipping-box-pk-12__36460.jpg?v=1736935088&width=2048"
+    image: "https://wbc.co.uk/cdn/shop/files/b12-12-bottle-budget-shipping-box-pk-12__57242.jpg?v=1737136495&width=2048"
   },
   {
     name: "Multi-Bottle Packaging",
@@ -49,14 +48,14 @@ const products = [
 ];
 
 const phone = "9575907557";
-const email = "md@kdzumanufacturing.online";
+const whatsapp = "https://wa.me/919575907557";
 
 export default function Home() {
   return (
     <main>
       <header className="site-header">
         <a href="#" className="brand">
-          <img src="logo.png" alt="KDZU Manufacturing Pvt. Ltd." />
+          <img src="/logo.png" alt="KDZU Manufacturing Pvt. Ltd." />
         </a>
 
         <nav>
@@ -81,8 +80,12 @@ export default function Home() {
             solutions for businesses across different industries.
           </p>
           <div className="hero-actions">
-            <a className="button-primary" href="#products">Explore Products</a>
-            <a className="button-outline" href="#contact">Request an Enquiry</a>
+            <a className="button-primary" href="#products">
+              Explore Products
+            </a>
+            <a className="button-outline" href="#contact">
+              Request an Enquiry
+            </a>
           </div>
         </div>
       </section>
@@ -113,9 +116,13 @@ export default function Home() {
               <div className="product-info">
                 <h3>{product.name}</h3>
                 <p>{product.description}</p>
-                <a href={`mailto:${email}?subject=${encodeURIComponent(
-                  "Product Enquiry - " + product.name
-                )}`}>
+                <a
+                  href={`${whatsapp}?text=${encodeURIComponent(
+                    "Hello KDZU Manufacturing, I want to enquire about " + product.name
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   Enquire Now →
                 </a>
               </div>
@@ -166,17 +173,34 @@ export default function Home() {
         <p className="eyebrow">GET IN TOUCH</p>
         <h2>Discuss Your Packaging Requirements</h2>
         <p>Contact KDZU Manufacturing Pvt. Ltd. for product enquiries.</p>
+
         <div className="contact-details">
-          <a href={`tel:${phone}`}>Phone: {phone}</a>
-          <a href={`mailto:${email}`}>Email: {email}</a>
+          <a href={`tel:${phone}`}>Call: {phone}</a>
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp: {phone}
+          </a>
         </div>
-        <a className="button-primary" href={`mailto:${email}?subject=Packaging%20Enquiry`}>
-          Send an Enquiry
+
+        <a
+          className="button-primary"
+          href={`${whatsapp}?text=${encodeURIComponent(
+            "Hello KDZU Manufacturing, I want to enquire about your packaging products."
+          )}`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Enquire on WhatsApp
         </a>
       </section>
 
       <footer className="site-footer">
-        <p>© {new Date().getFullYear()} KDZU Manufacturing Pvt. Ltd. All rights reserved.</p>
+        <p>
+          © {new Date().getFullYear()} KDZU Manufacturing Pvt. Ltd. All rights reserved.
+        </p>
         <p>Corrugated Box Manufacturing & Packaging Solutions</p>
       </footer>
     </main>
