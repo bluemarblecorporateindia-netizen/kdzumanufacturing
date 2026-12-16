@@ -1,49 +1,50 @@
 
+
 const products = [
   {
     name: "3 Ply Corrugated Boxes",
     description: "Corrugated packaging for everyday shipping and storage.",
-    image: "https://images.unsplash.com/photo-1607166452427-7e4477079cb9?auto=format&fit=crop&w=900&q=85"
+    image: "https://s.alicdn.com/@sc04/kf/H1770c2b6a9ed47649c0b8ebd9760475bp.png"
   },
   {
     name: "5 Ply Corrugated Boxes",
     description: "Multi-layer corrugated boxes for stronger packaging needs.",
-    image: "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=900&q=85"
+    image: "https://i.ebayimg.com/images/g/fXYAAOSwXatk1kZz/s-l1200.jpg"
   },
   {
     name: "7 Ply Heavy Duty Boxes",
     description: "Heavy-duty corrugated packaging for demanding applications.",
-    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=85"
+    image: "https://s.alicdn.com/@sc04/kf/H1770c2b6a9ed47649c0b8ebd9760475bp.png"
   },
   {
     name: "Printed Corrugated Boxes",
     description: "Printed packaging solutions for product and brand presentation.",
-    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+    image: "https://images.aasaan.shop/stores/manikprintpack/products/product_images/ed364ea7/resized_1751612822382-1792w.webp"
   },
   {
     name: "Customized Packaging Boxes",
     description: "Packaging boxes designed around your product requirements.",
-    image: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=900&q=85"
+    image: "https://rudrapackind.com/Content/rudrapackind.com/Product/Productphoto/609164995a._Corrugated-Boxes4.jpg"
   },
   {
     name: "Liquor Bottle Corrugated Boxes",
-    description: "Corrugated packaging solutions for bottle transportation.",
-    image: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=85"
+    description: "Protective corrugated cartons designed for bottle transportation.",
+    image: "https://wbc.co.uk/cdn/shop/files/b6-6-bottle-budget-shipping-box-pk-12__36460.jpg?v=1736935088&width=2048"
   },
   {
     name: "Multi-Bottle Packaging",
-    description: "Corrugated cartons for multiple-bottle packaging.",
-    image: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=900&q=85"
+    description: "Corrugated cartons with multiple internal compartments.",
+    image: "https://image.made-in-china.com/2f0j00TtAYqEQavJos/Brown-Kraft-24-Bottles-Cheap-Wine-Box.jpg"
   },
   {
     name: "Bottle Partitions & Dividers",
-    description: "Internal corrugated partitions to separate bottles in cartons.",
-    image: "https://images.unsplash.com/photo-1607622750671-6cd9a99eabd8?auto=format&fit=crop&w=900&q=85"
+    description: "Internal corrugated partitions to separate bottles inside cartons.",
+    image: "https://http2.mlstatic.com/D_NQ_NP_718248-MLM84956975770_052025-O.webp"
   },
   {
     name: "Heavy-Duty Liquor Cartons",
-    description: "Corrugated cartons for bottle packaging and handling.",
-    image: "https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&w=900&q=85"
+    description: "Strong corrugated cartons for secure bottle packaging and handling.",
+    image: "https://cdn.awsli.com.br/2500x2500/162/162402/produto/47452115/066430bb53.jpg"
   }
 ];
 
