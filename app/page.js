@@ -151,9 +151,6 @@ export default function Home() {
                 src={product.image}
                 alt={product.name}
                 loading="lazy"
-                onError={(e) => {
-                  e.currentTarget.style.visibility = "hidden";
-                }}
               />
 
               <div className="product-info">
@@ -242,7 +239,7 @@ export default function Home() {
             Office
           </h2>
 
-          <div style={{
+          <div className="office-photo-grid" style={{
             display: "grid",
             gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
             gap: "22px",
@@ -284,11 +281,15 @@ export default function Home() {
           </div>
         </div>
 
-        {/* MOBILE PHOTO RESPONSIVE STYLE */}
+        {/* OFFICE PHOTO MOBILE RESPONSIVE */}
         <style>{`
           @media (max-width: 600px) {
-            .locations img[alt^="KDZU Manufacturing Office"] {
-              height: 230px !important;
+            .office-photo-grid {
+              grid-template-columns: 1fr !important;
+            }
+
+            .office-photo-grid img {
+              height: 260px !important;
             }
           }
         `}</style>
