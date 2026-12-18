@@ -28,7 +28,7 @@ const products = [
   {
     name: "Liquor Bottle Corrugated Boxes",
     description: "Protective corrugated cartons designed for bottle transportation.",
-    image: "https://www.liquorpacbox.com/uploads/image/20260901/custom-scratch-resistant-corrugated01.webp"
+    image: "https://m.media-amazon.com/images/I/71ifeyo1kmL._AC_UF1000,1000_QL80_.jpg"
   },
   {
     name: "Multi-Bottle Packaging",
@@ -55,6 +55,8 @@ const email = "contact@kdzumanufacturing.online";
 export default function Home() {
   return (
     <main>
+
+      {/* HEADER */}
       <header className="site-header">
         <a href="#" className="brand">
           <img src="/logo.png" alt="KDZU Manufacturing Pvt. Ltd." />
@@ -78,8 +80,10 @@ export default function Home() {
         </a>
       </header>
 
+      {/* HERO SECTION */}
       <section className="hero" id="home">
         <div className="hero-content">
+
           <h2 style={{
             fontSize: "clamp(30px, 4vw, 48px)",
             fontWeight: 800,
@@ -89,9 +93,13 @@ export default function Home() {
             KDZU MANUFACTURING PVT. LTD.
           </h2>
 
-          <p className="eyebrow">CORRUGATED PACKAGING SOLUTIONS</p>
+          <p className="eyebrow">
+            CORRUGATED PACKAGING SOLUTIONS
+          </p>
 
-          <h1>Packaging Solutions Built Around Your Business</h1>
+          <h1>
+            Packaging Solutions Built Around Your Business
+          </h1>
 
           <p>
             KDZU Manufacturing Pvt. Ltd. offers corrugated box and packaging
@@ -107,11 +115,14 @@ export default function Home() {
               Request an Enquiry
             </a>
           </div>
+
         </div>
       </section>
 
+      {/* ABOUT US */}
       <section className="intro section" id="about">
         <p className="eyebrow">ABOUT KDZU</p>
+
         <h2>KDZU Manufacturing Pvt. Ltd.</h2>
 
         <p>
@@ -123,7 +134,9 @@ export default function Home() {
         </p>
       </section>
 
+      {/* PRODUCTS */}
       <section className="products-section section" id="products">
+
         <div className="section-heading">
           <p className="eyebrow">OUR PRODUCTS</p>
           <h2>Corrugated Packaging Range</h2>
@@ -133,10 +146,19 @@ export default function Home() {
         <div className="product-grid">
           {products.map((product) => (
             <article className="product-card" key={product.name}>
-              <img src={product.image} alt={product.name} />
+
+              <img
+                src={product.image}
+                alt={product.name}
+                loading="lazy"
+                onError={(e) => {
+                  e.currentTarget.style.visibility = "hidden";
+                }}
+              />
 
               <div className="product-info">
                 <h3>{product.name}</h3>
+
                 <p>{product.description}</p>
 
                 <a
@@ -149,13 +171,17 @@ export default function Home() {
                   Enquire Now →
                 </a>
               </div>
+
             </article>
           ))}
         </div>
       </section>
 
+      {/* INDUSTRIES */}
       <section className="industries section">
+
         <p className="eyebrow">PACKAGING APPLICATIONS</p>
+
         <h2>Serving Diverse Packaging Requirements</h2>
 
         <div className="industry-list">
@@ -166,15 +192,21 @@ export default function Home() {
           <span>Distribution & Logistics</span>
           <span>E-commerce</span>
         </div>
+
       </section>
 
+      {/* LOCATIONS */}
       <section className="locations section" id="locations">
+
         <p className="eyebrow">OUR PRESENCE</p>
+
         <h2>Office & Manufacturing Unit</h2>
 
         <div className="location-grid">
+
           <article className="location-card">
             <h3>Branch Office – Indore</h3>
+
             <p>
               605, Atulya IT Park,<br />
               Khandwa Road, IT Park Square,<br />
@@ -184,51 +216,94 @@ export default function Home() {
 
           <article className="location-card">
             <h3>Manufacturing Unit – Unnao</h3>
+
             <p>
               F-34, Site No. 1,<br />
               Unnao UPSIDC 1,<br />
               Unnao, Uttar Pradesh – 209801
             </p>
           </article>
+
         </div>
 
-        {/* OFFICE PHOTO */}
+        {/* OFFICE PHOTOS */}
         <div style={{
-          maxWidth: "750px",
+          maxWidth: "1100px",
           margin: "45px auto 35px",
+          padding: "0 15px",
           textAlign: "center"
         }}>
+
           <h2 style={{
             color: "#173B70",
             fontSize: "28px",
-            marginBottom: "20px"
+            marginBottom: "25px"
           }}>
             Office
           </h2>
 
-          <img
-            src="/office_image.png"
-            alt="KDZU Manufacturing Office"
-            style={{
-              width: "100%",
-              height: "auto",
-              display: "block",
-              border: "4px solid #173B70",
-              borderRadius: "14px",
-              padding: "5px",
-              boxSizing: "border-box",
-              background: "#ffffff"
-            }}
-          />
+          <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+            gap: "22px",
+            alignItems: "stretch"
+          }}>
+
+            <img
+              src="/office1.jpeg"
+              alt="KDZU Manufacturing Office View 1"
+              loading="lazy"
+              style={{
+                width: "100%",
+                height: "350px",
+                objectFit: "cover",
+                border: "4px solid #173B70",
+                borderRadius: "14px",
+                padding: "5px",
+                boxSizing: "border-box",
+                background: "#ffffff"
+              }}
+            />
+
+            <img
+              src="/office2.jpeg"
+              alt="KDZU Manufacturing Office View 2"
+              loading="lazy"
+              style={{
+                width: "100%",
+                height: "350px",
+                objectFit: "cover",
+                border: "4px solid #173B70",
+                borderRadius: "14px",
+                padding: "5px",
+                boxSizing: "border-box",
+                background: "#ffffff"
+              }}
+            />
+
+          </div>
         </div>
 
-        {/* DIRECTORS */}
+        {/* MOBILE PHOTO RESPONSIVE STYLE */}
+        <style>{`
+          @media (max-width: 600px) {
+            .locations img[alt^="KDZU Manufacturing Office"] {
+              height: 230px !important;
+            }
+          }
+        `}</style>
+
+        {/* OUR DIRECTORS */}
         <div style={{
           maxWidth: "900px",
           margin: "40px auto 10px",
+          padding: "0 15px",
           textAlign: "center"
         }}>
-          <p className="eyebrow">OUR LEADERSHIP</p>
+
+          <p className="eyebrow">
+            OUR LEADERSHIP
+          </p>
 
           <h2 style={{
             color: "#173B70",
@@ -242,18 +317,25 @@ export default function Home() {
             gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
             gap: "20px"
           }}>
+
             <div style={{
               background: "#f2f6fa",
               border: "2px solid #173B70",
               borderRadius: "12px",
               padding: "25px 15px"
             }}>
-              <h3 style={{ color: "#173B70", margin: 0 }}>
+
+              <h3 style={{
+                color: "#173B70",
+                margin: 0
+              }}>
                 Shivam Bhadauriya
               </h3>
+
               <p style={{ marginBottom: 0 }}>
                 Director
               </p>
+
             </div>
 
             <div style={{
@@ -262,27 +344,40 @@ export default function Home() {
               borderRadius: "12px",
               padding: "25px 15px"
             }}>
-              <h3 style={{ color: "#173B70", margin: 0 }}>
+
+              <h3 style={{
+                color: "#173B70",
+                margin: 0
+              }}>
                 Krishnapal Singh Sengar
               </h3>
+
               <p style={{ marginBottom: 0 }}>
                 Director
               </p>
+
             </div>
+
           </div>
         </div>
+
       </section>
 
+      {/* CONTACT SECTION */}
       <section className="contact-section section" id="contact">
+
         <p className="eyebrow">GET IN TOUCH</p>
 
-        <h2>Discuss Your Packaging Requirements</h2>
+        <h2>
+          Discuss Your Packaging Requirements
+        </h2>
 
         <p>
           Contact KDZU Manufacturing Pvt. Ltd. for product enquiries.
         </p>
 
         <div className="contact-details">
+
           <a href={`tel:${phone1}`}>
             Mobile 1: {phone1}
           </a>
@@ -294,6 +389,7 @@ export default function Home() {
           <a href={`mailto:${email}`}>
             Email: {email}
           </a>
+
         </div>
 
         <a
@@ -306,17 +402,23 @@ export default function Home() {
         >
           Contact Us on WhatsApp
         </a>
+
       </section>
 
+      {/* FOOTER */}
       <footer className="site-footer">
+
         <p>
-          © {new Date().getFullYear()} KDZU Manufacturing Pvt. Ltd. All rights reserved.
+          © {new Date().getFullYear()} KDZU Manufacturing Pvt. Ltd.
+          All rights reserved.
         </p>
 
         <p>
           Corrugated Box Manufacturing & Packaging Solutions
         </p>
+
       </footer>
+
     </main>
   );
 }
