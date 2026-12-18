@@ -28,7 +28,7 @@ const products = [
   {
     name: "Liquor Bottle Corrugated Boxes",
     description: "Protective corrugated cartons designed for bottle transportation.",
-    image: "https://wbc.co.uk/cdn/shop/files/b12-12-bottle-budget-shipping-box-pk-12__57242.jpg?v=1737136495&width=2048"
+    image: "https://www.liquorpacbox.com/uploads/image/20260901/custom-scratch-resistant-corrugated01.webp"
   },
   {
     name: "Multi-Bottle Packaging",
@@ -47,8 +47,9 @@ const products = [
   }
 ];
 
-const phone = "9575907557";
-const whatsapp = "https://wa.me/919575907557";
+const phone1 = "9389715508";
+const phone2 = "8602741211";
+const whatsapp = "https://wa.me/919389715508";
 const email = "contact@kdzumanufacturing.online";
 
 export default function Home() {
@@ -79,7 +80,6 @@ export default function Home() {
 
       <section className="hero" id="home">
         <div className="hero-content">
-
           <h2 style={{
             fontSize: "clamp(30px, 4vw, 48px)",
             fontWeight: 800,
@@ -113,6 +113,7 @@ export default function Home() {
       <section className="intro section" id="about">
         <p className="eyebrow">ABOUT KDZU</p>
         <h2>KDZU Manufacturing Pvt. Ltd.</h2>
+
         <p>
           We are a manufacturing company focused on corrugated boxes and
           packaging solutions. Our product range includes standard,
@@ -190,6 +191,86 @@ export default function Home() {
             </p>
           </article>
         </div>
+
+        {/* OFFICE PHOTO */}
+        <div style={{
+          maxWidth: "750px",
+          margin: "45px auto 35px",
+          textAlign: "center"
+        }}>
+          <h2 style={{
+            color: "#173B70",
+            fontSize: "28px",
+            marginBottom: "20px"
+          }}>
+            Office
+          </h2>
+
+          <img
+            src="/office_image.png"
+            alt="KDZU Manufacturing Office"
+            style={{
+              width: "100%",
+              height: "auto",
+              display: "block",
+              border: "4px solid #173B70",
+              borderRadius: "14px",
+              padding: "5px",
+              boxSizing: "border-box",
+              background: "#ffffff"
+            }}
+          />
+        </div>
+
+        {/* DIRECTORS */}
+        <div style={{
+          maxWidth: "900px",
+          margin: "40px auto 10px",
+          textAlign: "center"
+        }}>
+          <p className="eyebrow">OUR LEADERSHIP</p>
+
+          <h2 style={{
+            color: "#173B70",
+            marginBottom: "25px"
+          }}>
+            Our Directors
+          </h2>
+
+          <div style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))",
+            gap: "20px"
+          }}>
+            <div style={{
+              background: "#f2f6fa",
+              border: "2px solid #173B70",
+              borderRadius: "12px",
+              padding: "25px 15px"
+            }}>
+              <h3 style={{ color: "#173B70", margin: 0 }}>
+                Shivam Bhadauriya
+              </h3>
+              <p style={{ marginBottom: 0 }}>
+                Director
+              </p>
+            </div>
+
+            <div style={{
+              background: "#f2f6fa",
+              border: "2px solid #173B70",
+              borderRadius: "12px",
+              padding: "25px 15px"
+            }}>
+              <h3 style={{ color: "#173B70", margin: 0 }}>
+                Krishnapal Singh Sengar
+              </h3>
+              <p style={{ marginBottom: 0 }}>
+                Director
+              </p>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="contact-section section" id="contact">
@@ -202,8 +283,12 @@ export default function Home() {
         </p>
 
         <div className="contact-details">
-          <a href={`tel:${phone}`}>
-            Phone: {phone}
+          <a href={`tel:${phone1}`}>
+            Mobile 1: {phone1}
+          </a>
+
+          <a href={`tel:${phone2}`}>
+            Mobile 2: {phone2}
           </a>
 
           <a href={`mailto:${email}`}>
